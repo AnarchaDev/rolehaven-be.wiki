@@ -8,7 +8,7 @@ There are users and teams in the system. A user can get access to multiple teams
 
 ### Aliases
 
-An alias is a shared identity that share some attributes with a user. Teams and users can be given access to it. An alias can become part of a team. It can also be given access to content. 
+An alias is a shared identity that share some attributes with a user. Teams and users can be given access to it. An alias can become part of a team. It can also be given access to and be marked as the creator of the content. 
 
 ### Visibility and access level
 
