@@ -1,4 +1,4 @@
-# The Content Creator's Guide
+# The Content Creator Guide
 
 ## Permissions
 
