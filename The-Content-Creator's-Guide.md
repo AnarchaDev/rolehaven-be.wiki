@@ -24,23 +24,23 @@ All of the above applies to content also apply to users and teams.
 
 One or more users can be given access to the content. This allows them to retrieve it. The users can also be set as administrators of the content, allowing them to modify and remove it. 
 
-This overrides the access level requirement. 
+This overrides the access level requirement. The access level of a user is ignored when the user is given explicit access to the content.
 
 ### Team access
 
 One or more teams can be given access to the content. This allows all users who are part of the team to retrieve it. The teams can also be set as administrators of the content, allowing all the team members to modify and remove it. 
 
-This overrides the access level requirement. 
+This overrides the access level requirement. The access level of a user is ignored when the user is given explicit access to the content.
 
 ### Ban
 
-Users and teams can be banned from accessing content.
+Users and teams can be banned from accessing content. They will not be able to retrieve nor see the content.
 
 ### Public access
 
 Content can be set as public. Public content can be retrieved by all teams and users with high enough access level.
 
-A user or team will still be required to be and administrator to modify or remove the content. Banned users and teams will not be able to access the content. 
+A user or team will still be required to be an administrator to modify or remove the content. Banned users and teams will not be able to access nor see the content. 
 
 ### Owner
 
@@ -78,9 +78,7 @@ All the content store the date when it was last modified. This will automaticall
 
 An alias can be set as the owner of the content. This alias will override the normal owner when the content is retrieved by other users or teams. 
 
-The owner alias is stored separately from the owner in the content. The owner is still the one with full access to the content. 
-
-The owner alias can be updated after the content has been created.
+The owner alias is stored separately from the owner in the content. The owner alias can be updated after the content has been created.
 
 Example:
 
@@ -90,14 +88,14 @@ The user “anna” creates a document and chooses to create it under the alias 
 
 A custom date for when the content was last updated can be set. This date will be used when users or teams retrieve the content. It will also be used when sorting the content by when it was last updated. 
 
-The custom last updated date is stores separately from the actual one. 
+The custom last updated date is stored separately from the true one. 
 
 Example:
 A document is updated at 12th December 2017. A user decides to enter a custom date of 10th December 2017. 10th December is the date that would be shown as the date when the document was last updated. 
 
 ### Creation date
 
-A custom date for when the content was created can be set. This date will be used when users or teams retrieve the content. It will also be used when sorting the content by when it was last updated. 
+A custom date for when the content was created can be set. This date will be used when users or teams retrieve the content. It will be used when sorting the content by when it was last updated. 
 
 Example:
 A chat message is sent at 12th December 2017. A user decides to enter a custom date of 10th December 2017. 10th December is the date that would be shown to all the users who received the message. 
